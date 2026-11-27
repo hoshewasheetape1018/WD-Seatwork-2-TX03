@@ -4,16 +4,12 @@
 
 <br />
 <div align="center">
-  <a href="https://github.com/francesca1018/">
-  <!-- TODO: If you want to add logo or banner you can add it here -->
-    <img src="https://pbs.twimg.com/media/Fc5cx5QaMAEtKxr.jpg:large" alt="Nyebe" width="130" height="100">
-  </a>
 <!-- TODO: Change Title to the name of the title of your Project -->
   <h3 align="center">Hewwo</h3>
 </div>
 <!-- TODO: Make a short description -->
 <div align="center">
-  Hewwo(❁´◡`❁)
+  Hewwo(❁´◡`❁) This is my portfolio website from 2024. Feel free to browse my old art stuff omg
 </div>
 
 <br />
